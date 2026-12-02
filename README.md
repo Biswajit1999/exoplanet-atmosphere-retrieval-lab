@@ -189,3 +189,7 @@ python scripts/render_evidence_page.py
 python scripts/profile_evidence_tables.py
 python scripts/render_table_profiles.py
 ```
+
+### Common-window spectral audit
+
+The [3.0–3.4 μm diagnostic](research/common-spectral-window-audit.json) compares weighted transit depths for retained PRISM, NIRCam F322W2 and NIRSpec G395H NRS1 bins fully inside that interval. PRISM has a higher weighted mean than NIRCam by about 298 ppm; the bins do not have identical coverage or weights, and constant-depth fits have appreciable residual structure. This is not a calibrated instrument-offset measurement or molecular detection. Run `node scripts/audit_common_spectral_window.js`.
