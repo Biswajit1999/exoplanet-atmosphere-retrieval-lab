@@ -1,0 +1,62 @@
+{
+  "source": "data/wasp39b_benchmark.json",
+  "doi": "10.5281/zenodo.10161743",
+  "window_um": [
+    3,
+    3.4
+  ],
+  "selection": "Only bins fully contained in the window; no interpolation",
+  "rows": [
+    {
+      "instrument": "NIRSpec_PRISM",
+      "n": 10,
+      "covered_low_um": 3.00727847,
+      "covered_high_um": 3.38149206,
+      "weighted_depth_ppm": 21570.479397697305,
+      "formal_diagonal_error_ppm": 22.30841308340449,
+      "chi2_constant": 54.26007541469897,
+      "dof": 9
+    },
+    {
+      "instrument": "NIRCam_F322W2",
+      "n": 12,
+      "covered_low_um": 3.00025344,
+      "covered_high_um": 3.39169693,
+      "weighted_depth_ppm": 21272.497489391186,
+      "formal_diagonal_error_ppm": 26.7852603393206,
+      "chi2_constant": 31.468055881351955,
+      "dof": 11
+    },
+    {
+      "instrument": "NIRSpec_G395H_NRS1",
+      "n": 11,
+      "covered_low_um": 3.01685011,
+      "covered_high_um": 3.37229673,
+      "weighted_depth_ppm": 21326.490020237314,
+      "formal_diagonal_error_ppm": 23.495082681718532,
+      "chi2_constant": 11.547525600898597,
+      "dof": 10
+    }
+  ],
+  "contrasts": [
+    {
+      "a": "NIRSpec_PRISM",
+      "b": "NIRCam_F322W2",
+      "depth_difference_ppm": 297.9819083061193,
+      "formal_independent_error_ppm": 34.85850636136026
+    },
+    {
+      "a": "NIRSpec_PRISM",
+      "b": "NIRSpec_G395H_NRS1",
+      "depth_difference_ppm": 243.98937745999137,
+      "formal_independent_error_ppm": 32.39883029556164
+    },
+    {
+      "a": "NIRCam_F322W2",
+      "b": "NIRSpec_G395H_NRS1",
+      "depth_difference_ppm": -53.99253084612792,
+      "formal_independent_error_ppm": 35.629609619892996
+    }
+  ],
+  "scope": "Descriptive common-window comparison, not exact matched spectral response; differences in bin coverage, wavelength structure, covariance and reduction systematics may affect the means. Formal errors assume independent bins and are not evidence for instrument offsets or atmospheric detections."
+}
